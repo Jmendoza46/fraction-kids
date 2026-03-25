@@ -1,0 +1,24 @@
+{
+  "name": "Fraction Hero!",
+  "short_name": "Fraction Hero",
+  "description": "Learn fractions the fun way! A fraction reviewer and test app for grade schoolers.",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0d9488",
+  "background_color": "#f0fdfa",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

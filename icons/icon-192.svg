@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0d9488"/>
+  <text x="96" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">1</text>
+  <line x1="56" y1="88" x2="136" y2="88" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <text x="96" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">2</text>
+  <text x="96" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">HERO</text>
+</svg>
